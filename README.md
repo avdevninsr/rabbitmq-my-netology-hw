@@ -1,0 +1,1 @@
+# rabbitmq-my-netology-hw
